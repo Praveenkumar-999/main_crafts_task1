@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MainCrafts — Modern Landing</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome (icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="" crossorigin="anonymous">
+
+  <link rel="stylesheet" href="main1.css">
+  <meta name="description" content="Modern, responsive landing page — hero, features, footer.">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <a href="#" class="logo">MainCrafts</a>
+      </div>
+      <nav class="nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <h1>Build modern web solutions with us</h1>
+        <p class="tagline">Simple. Fast. Portfolio-ready.</p>
+        <a class="btn primary" href="#features">Get Started</a>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="features">
+      <div class="container">
+        <h2 class="section-title">What we offer</h2>
+        <div class="cards">
+          <article class="card">
+            <i class="fa-solid fa-rocket fa-2x"></i>
+            <h3>Fast Launch</h3>
+            <p>Ship pixel-perfect landing pages quickly — optimized for mobile.</p>
+          </article>
+
+          <article class="card">
+            <i class="fa-solid fa-paint-brush fa-2x"></i>
+            <h3>Beautiful Design</h3>
+            <p>Modern gradients, subtle shadows, and readable typography.</p>
+          </article>
+
+          <article class="card">
+            <i class="fa-solid fa-code fa-2x"></i>
+            <h3>Clean Code</h3>
+            <p>Semantic HTML5 and organized CSS that’s easy to reuse.</p>
+          </article>
+
+          <article class="card">
+            <i class="fa-solid fa-users fa-2x"></i>
+            <h3>Community</h3>
+            <p>Connect with peers, share templates and learn together.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About / Contact (simple placeholders) -->
+    <section id="about" class="about">
+      <div class="container">
+        <h2>About MainCrafts</h2>
+        <p>Learn and build real projects. Resources & tutorials included.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2>Contact</h2>
+        <p>Email: hr@maincrafts.com</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <small>© <span id="year"></span> MainCrafts. All rights reserved.</small>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // small nicety
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
